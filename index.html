@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>المرابط | سوق المواشي الذكي</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;600&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+        }
+        .font-headline-lg, .font-headline-md, .font-display-lg {
+            font-family: 'Noto Sans Arabic', 'Montserrat', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .verified-badge {
+            background: linear-gradient(135deg, #ffe088 0%, #cba72f 100%);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#edeeef",
+                    "on-background": "#191c1d",
+                    "surface-container-low": "#f3f4f5",
+                    "tertiary-container": "#cba72f",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-container": "#83a69c",
+                    "on-primary-fixed": "#00201a",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-fixed": "#c5eadf",
+                    "tertiary-fixed": "#ffe088",
+                    "on-surface": "#191c1d",
+                    "tertiary": "#735c00",
+                    "on-secondary-fixed": "#2d150d",
+                    "on-tertiary-container": "#4e3d00",
+                    "on-secondary-fixed-variant": "#5e3f35",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9fa",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-container": "#79574c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#e9bdae",
+                    "on-primary": "#ffffff",
+                    "primary": "#01261f",
+                    "outline-variant": "#c1c8c4",
+                    "surface-container-high": "#e7e8e9",
+                    "on-tertiary-fixed": "#241a00",
+                    "surface": "#f8f9fa",
+                    "secondary": "#79564b",
+                    "on-surface-variant": "#414846",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#2b4d44",
+                    "secondary-fixed": "#ffdbcf",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "inverse-primary": "#aacec3",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "surface-tint": "#43655c",
+                    "inverse-surface": "#2e3132",
+                    "error": "#ba1a1a",
+                    "outline": "#717976",
+                    "primary-container": "#1a3c34",
+                    "primary-fixed-dim": "#aacec3",
+                    "surface-dim": "#d9dadb",
+                    "secondary-container": "#fed0c1",
+                    "surface-variant": "#e1e3e4",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "2xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "3rem",
+                    "md": "1.5rem",
+                    "container-max": "1280px",
+                    "xs": "0.5rem",
+                    "sm": "1rem",
+                    "base": "4px",
+                    "gutter": "1.5rem",
+                    "lg": "2rem"
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="bg-surface-container-lowest sticky top-0 z-50 shadow-sm">
+<nav class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="text-headline-md font-bold text-primary">
+                المرابط
+            </div>
+<div class="hidden md:flex items-center space-x-lg space-x-reverse">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#features">المميزات</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#how-it-works">كيف يعمل؟</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#group-buying">الشراء الجماعي</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#app-preview">معاينة التطبيق</a>
+</div>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all">
+                حمل التطبيق
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-xl pb-20 md:pt-32 md:pb-40">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div class="space-y-md">
+<span class="inline-block px-sm py-1 bg-primary-fixed text-on-primary-fixed rounded-full font-label-md">
+                        تجارة مواشي ذكية وآمنة
+                    </span>
+<h1 class="font-display-lg text-display-lg text-primary leading-tight">
+                        المرابط: سوق المواشي الذكي
+                    </h1>
+<p class="font-headline-md text-headline-md text-secondary">
+                        بيع. شراء. توصيل. بكل أمان.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        منصة موثوقة لتجارة المواشي مع مستخدمين معتمدين، مدفوعات آمنة، وتتبع تسليم قائم على رموز QR لضمان راحة بالك الكاملة.
+                    </p>
+<div class="flex flex-wrap gap-sm pt-md">
+<button class="bg-primary text-on-primary px-lg py-md rounded-2xl font-label-md shadow-lg hover:shadow-xl hover:translate-y-[-2px] transition-all">
+                            تحميل التطبيق (أندرويد)
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-primary-fixed/20 rounded-full blur-3xl"></div>
+<img alt="تطبيق المرابط للمواشي" class="w-full h-auto rounded-2xl shadow-2xl" src="https://lh3.googleusercontent.com/aida/AP1WRLtLfJ2XFxYvzKdDa33m2GkUzJObeNi496KU-dS74j2v8JZVTk9tRLyEbX0mNlQk9j1YDDOHC4rK_KLS2gvWcvph_AM-DyN7wGGV9TfK58M_bWcwRpXOypQXXakP8NPZIWJSIHzC5QOXIfKj8RpK6zt59nXh2dBdl-XPfiCYJGjUBhvQokOQHkdjs7D29XhKo37ccxadANZAsTFavDYMmI0oQvMHG6L_BK89lzCVQpM4EV-5n5m1ecxA95w"/>
+</div>
+</div>
+</section>
+<!-- Live Stats Section -->
+<section class="bg-surface-container-low border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-gutter py-lg">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg text-center">
+<div class="flex flex-col">
+<span class="font-display-lg text-headline-lg text-primary">10k+</span>
+<span class="font-label-md text-on-surface-variant uppercase tracking-widest">مستخدم مسجل</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-headline-lg text-primary">5k+</span>
+<span class="font-label-md text-on-surface-variant uppercase tracking-widest">رأس ماشية معروض</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-headline-lg text-primary">2.5k+</span>
+<span class="font-label-md text-on-surface-variant uppercase tracking-widest">عملية تسليم ناجحة</span>
+</div>
+</div>
+</div>
+</section>
+<!-- App Preview Section -->
+<section class="py-xl bg-surface" id="app-preview">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">معاينة التطبيق</h2>
+<p class="text-on-surface-variant">تجربة مستخدم متكاملة لكل أطراف العملية</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="bg-white p-lg rounded-2xl border border-outline-variant shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">shopping_cart</span>
+<h3 class="font-headline-md text-primary mb-sm">واجهة المشتري</h3>
+<p class="text-on-surface-variant">تصفح المواشي، المقارنة بين الأسعار، والمشاركة في الشراء الجماعي بسهولة.</p>
+</div>
+<div class="bg-white p-lg rounded-2xl border border-outline-variant shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">storefront</span>
+<h3 class="font-headline-md text-primary mb-sm">واجهة البائع</h3>
+<p class="text-on-surface-variant">إدارة القوائم، متابعة العروض، والتحقق من تحويلات المشتريين الموثقة.</p>
+</div>
+<div class="bg-white p-lg rounded-2xl border border-outline-variant shadow-sm text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">local_shipping</span>
+<h3 class="font-headline-md text-primary mb-sm">واجهة السائق</h3>
+<p class="text-on-surface-variant">إدارة مهام التوصيل، استخدام خرائط التتبع، وإنهاء التسليم عبر رمز QR.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Problem vs Solution -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary">تطوير السوق التقليدي</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Traditional Way -->
+<div class="bg-surface-container-highest p-lg rounded-2xl border border-outline-variant">
+<div class="flex items-center gap-sm mb-md text-error">
+<span class="material-symbols-outlined">warning</span>
+<h3 class="font-headline-md text-headline-md">الطريقة التقليدية</h3>
+</div>
+<ul class="space-y-md">
+<li class="flex items-start gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-error shrink-0">close</span>
+<span>تجارة غير منظمة عبر مجموعات غير رسمية تفتقر للتوثيق.</span>
+</li>
+<li class="flex items-start gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-error shrink-0">close</span>
+<span>طرق دفع غير آمنة تزيد من مخاطر الاحتيال والسرقة.</span>
+</li>
+<li class="flex items-start gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-error shrink-0">close</span>
+<span>غياب التحقق من هوية البائع أو الحالة الصحية للماشية.</span>
+</li>
+</ul>
+</div>
+<!-- The Almarbat Way -->
+<div class="bg-primary-container p-lg rounded-2xl shadow-xl">
+<div class="flex items-center gap-sm mb-md text-primary-fixed">
+<span class="material-symbols-outlined">verified</span>
+<h3 class="font-headline-md text-headline-md text-on-primary">طريقة المرابط</h3>
+</div>
+<ul class="space-y-md">
+<li class="flex items-start gap-xs text-on-primary/80">
+<span class="material-symbols-outlined text-primary-fixed shrink-0">check_circle</span>
+<span>نظام بيئي موثق حيث تخضع هوية كل مستخدم لاعتماد الإدارة.</span>
+</li>
+<li class="flex items-start gap-xs text-on-primary/80">
+<span class="material-symbols-outlined text-primary-fixed shrink-0">check_circle</span>
+<span>مدفوعات آمنة بنظام الوساطة مع كشف كامل للاحتيال وتدقيق الإثباتات.</span>
+</li>
+<li class="flex items-start gap-xs text-on-primary/80">
+<span class="material-symbols-outlined text-primary-fixed shrink-0">check_circle</span>
+<span>نظام تأكيد عبر QR يضمن عدم إنهاء عملية التسليم إلا بعد الاستلام الفعلي.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Group Buying Section -->
+<section class="py-xl bg-white" id="group-buying">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-tertiary-container/10 p-lg md:p-xl rounded-2xl border border-tertiary-container flex flex-col md:flex-row gap-lg items-center">
+<div class="flex-1 space-y-md">
+<h2 class="font-headline-lg text-headline-lg text-tertiary">ميزة الشراء الجماعي</h2>
+<p class="text-on-surface-variant font-body-lg">
+    نقدم حلاً مبتكراً لمشاركة التكاليف. الآن يمكن لعدة مشترين تجميع أموالهم لشراء ماشية واحدة أو مجموعة كبيرة، مما يسهل الحصول على أفضل الأسعار وتقاسم اللحوم أو الاستثمارات.
+</p>
+<ul class="space-y-sm">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary">group_add</span>
+<span class="text-on-surface">إنشاء مجموعة شراء ودعوة الأصدقاء</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary">account_balance_wallet</span>
+<span class="text-on-surface">تحديد مساهمة كل فرد في المبلغ الإجمالي</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary">verified_user</span>
+<span class="text-on-surface">إدارة المحفظة المشتركة بضمان منصة المرابط</span>
+</li>
+</ul>
+</div>
+<div class="w-full md:w-1/3 flex justify-center">
+<div class="w-32 h-32 bg-tertiary text-on-tertiary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl">groups</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Features Grid -->
+<section class="py-xl bg-surface-container-lowest" id="features">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="mb-xl max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">مميزات المنصة</h2>
+<p class="text-on-surface-variant">كل ما تحتاجه لتداول المواشي بثقة وكفاءة في العصر الرقمي الحديث.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Feature 1 -->
+<div class="bg-white p-lg rounded-2xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center mb-md group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">pets</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-sm">سوق المواشي</h4>
+<p class="text-on-surface-variant font-body-md">تصفح قوائم واسعة مع صور مفصلة، سجل الأسعار، ومعلومات صحية من بائعين موثقين.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-white p-lg rounded-2xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center mb-md group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">badge</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-sm">التحقق من الهوية (KYC)</h4>
+<p class="text-on-surface-variant font-body-md">فحوصات هوية صارمة ومعتمدة لضمان مجتمع عالي الثقة والتخلص من الحسابات الوهمية.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-white p-lg rounded-2xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center mb-md group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">shield</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-sm">مدفوعات آمنة</h4>
+<p class="text-on-surface-variant font-body-md">كشف احتيال متطور وعمليات تدقيق للمعاملات لحماية أصولك المالية.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="py-xl bg-white" id="how-it-works">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">كيف يعمل المرابط؟</h2>
+<p class="text-on-surface-variant">خطوات بسيطة لتجارة آمنة</p>
+</div>
+<div class="relative">
+<!-- Steps Track -->
+<div class="hidden lg:block absolute top-12 left-0 w-full h-0.5 bg-outline-variant -z-10"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-lg">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md mb-md border-4 border-white shadow-md">1</div>
+<h5 class="font-label-md text-primary mb-xs">اختيار الماشية</h5>
+<p class="text-caption text-on-surface-variant">تصفح السوق واختر ما يناسبك</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md mb-md border-4 border-white shadow-md">2</div>
+<h5 class="font-label-md text-primary mb-xs">الحجز</h5>
+<p class="text-caption text-on-surface-variant">احجز طلبك لتثبيت الرأس</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md mb-md border-4 border-white shadow-md">3</div>
+<h5 class="font-label-md text-primary mb-xs">رفع الدفع</h5>
+<p class="text-caption text-on-surface-variant">رفع إيصال التحويل عبر التطبيق</p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md mb-md border-4 border-white shadow-md">4</div>
+<h5 class="font-label-md text-primary mb-xs">تدقيق الإدارة</h5>
+<p class="text-caption text-on-surface-variant">مراجعة الإيصال واعتماد الدفعة</p>
+</div>
+<!-- Step 5 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md mb-md border-4 border-white shadow-md">5</div>
+<h5 class="font-label-md text-primary mb-xs">تأكيد الاستلام</h5>
+<p class="text-caption text-on-surface-variant">تأكيد المشتري والبائع للطلب</p>
+</div>
+<!-- Step 6 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md mb-md border-4 border-white shadow-md">6</div>
+<h5 class="font-label-md text-primary mb-xs">التوصيل</h5>
+<p class="text-caption text-on-surface-variant">تتبع السائق والمسح بـ QR</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="py-xl" id="trust">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-primary rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-2xl">
+<div class="p-lg md:p-xl space-y-md">
+<h2 class="font-headline-lg text-headline-lg text-on-primary">التزامنا بالثقة</h2>
+<p class="text-on-primary/80 font-body-lg">لقد صممنا المرابط ليكون المكان الأكثر أمانًا لتجارة المواشي، حيث نجمع بين القيم التقليدية والأمان الحديث.</p>
+<div class="space-y-sm">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-primary">تحقق يدوي من جميع قوائم المواشي</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-primary">بروتوكولات تحقق من الهوية مدعومة رسمياً</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-primary">بيئة سوق تخضع لرقابة إدارية كاملة</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-primary">منع نشط للاحتيال ومراقبة مستمرة</span>
+</div>
+</div>
+</div>
+<div class="relative h-full min-h-[400px]">
+<img alt="مزارعون يستخدمون تطبيق المرابط" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLs4zDeIuN61dq3nP96eFjHosui-3c-uhvlMi4C8UrJ7z7Yt0_4HljW7gwO5KT30R5CsKJlE_pBSkn8eiieKRp-2romaWPkM_SH7xbbWdivQ8ZRkC7vdqXLS8fgASrwJHbevpu0LGj7iqzetIZl2mJgEcBRHxaT-jjS6Snu6e9ucTtvvMUaoRsEgMdxqkGiQF5OBUptSOqqPb5e-QQ9QxrZVUTXA3DKnkT-DnsrFZ94SetkrvS1SN1Yyswc"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="bg-surface-container p-xl rounded-2xl text-center border border-outline-variant relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-md">ابدأ تجارة المواشي بأمان اليوم</h2>
+<p class="text-on-surface-variant mb-xl max-w-xl mx-auto">انضم إلى سوق المواشي الأسرع نموًا في المنطقة. موثق، آمن، واحترافي.</p>
+<div class="flex flex-wrap justify-center gap-sm">
+<button class="bg-primary text-on-primary px-lg py-md rounded-2xl font-label-md shadow-lg hover:shadow-xl hover:translate-y-[-2px] transition-all">
+                                تحميل التطبيق (أندرويد)
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-primary text-on-primary border-t border-outline-variant">
+<div class="w-full py-xl px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center md:items-start gap-xl">
+<div class="space-y-md text-center md:text-right">
+<div class="text-headline-md font-bold text-on-primary">
+                    المرابط
+                </div>
+<p class="font-caption text-caption max-w-xs opacity-80">
+                    © 2024 سوق المرابط للمواشي. جميع الحقوق محفوظة.
+                </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-md md:gap-xl">
+<a class="text-on-primary/80 font-label-md hover:text-on-primary underline transition-opacity" href="mailto:support@almarbat.com">البريد الإلكتروني</a>
+<a class="text-on-primary/80 font-label-md hover:text-on-primary underline transition-opacity" href="#">واتساب</a>
+<a class="text-on-primary/80 font-label-md hover:text-on-primary underline transition-opacity" href="#">سياسة الخصوصية</a>
+<a class="text-on-primary/80 font-label-md hover:text-on-primary underline transition-opacity" href="#">شروط الخدمة</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Simple visibility observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
