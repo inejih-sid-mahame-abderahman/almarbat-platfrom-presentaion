@@ -2,15 +2,15 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ALMARBAT Marketplace - Demo Presentation Panel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>ALMARBAT Marketplace - المعرض التفاعلي للمربط</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
-        /* --- DESIGN SYSTEM TOKENS --- */
+        /* --- DESIGN SYSTEM TOKENS (14 إعدادات لونية جديدة و محسّنة) --- */
         :root {
             /* 1. Green Theme (Agriculture Default) */
             --theme-1-primary: #10b981;
@@ -23,8 +23,7 @@
             --theme-1-text: #0f172a;
             --theme-1-text-secondary: #475569;
             --theme-1-shadow: rgba(16, 185, 129, 0.15);
-
-            /* 2. Brown Desert Theme (Mauritania Desert Style) */
+            /* 2. Brown Desert Theme */
             --theme-2-primary: #b45309;
             --theme-2-primary-hover: #92400e;
             --theme-2-secondary: #d97706;
@@ -35,8 +34,7 @@
             --theme-2-text: #1c1917;
             --theme-2-text-secondary: #57534e;
             --theme-2-shadow: rgba(180, 83, 9, 0.15);
-
-            /* 3. Blue Tech Theme (Modern Fintech Style) */
+            /* 3. Blue Tech Theme */
             --theme-3-primary: #2563eb;
             --theme-3-primary-hover: #1d4ed8;
             --theme-3-secondary: #3b82f6;
@@ -47,8 +45,7 @@
             --theme-3-text: #0f172a;
             --theme-3-text-secondary: #475569;
             --theme-3-shadow: rgba(37, 99, 235, 0.15);
-
-            /* 4. Dark Mode (Premium Night Mode) */
+            /* 4. Dark Mode Premium */
             --theme-4-primary: #10b981;
             --theme-4-primary-hover: #34d399;
             --theme-4-secondary: #64748b;
@@ -59,8 +56,7 @@
             --theme-4-text: #f8fafc;
             --theme-4-text-secondary: #94a3b8;
             --theme-4-shadow: rgba(0, 0, 0, 0.5);
-
-            /* 5. Orange Marketplace Theme (Sales Vibe) */
+            /* 5. Orange Marketplace Theme */
             --theme-5-primary: #f97316;
             --theme-5-primary-hover: #ea580c;
             --theme-5-secondary: #fb923c;
@@ -71,8 +67,7 @@
             --theme-5-text: #171717;
             --theme-5-text-secondary: #525252;
             --theme-5-shadow: rgba(249, 115, 22, 0.15);
-
-            /* 6. Purple Premium Theme (Luxury Feel) */
+            /* 6. Purple Premium Theme */
             --theme-6-primary: #7c3aed;
             --theme-6-primary-hover: #6d28d9;
             --theme-6-secondary: #a78bfa;
@@ -83,8 +78,7 @@
             --theme-6-text: #0f172a;
             --theme-6-text-secondary: #475569;
             --theme-6-shadow: rgba(124, 58, 237, 0.15);
-
-            /* 7. Red Alert Theme (Urgent/Featured Animals) */
+            /* 7. Red Alert Theme */
             --theme-7-primary: #dc2626;
             --theme-7-primary-hover: #b91c1c;
             --theme-7-secondary: #f87171;
@@ -95,8 +89,85 @@
             --theme-7-text: #111827;
             --theme-7-text-secondary: #4b5563;
             --theme-7-shadow: rgba(220, 38, 38, 0.15);
-
-            /* Default Application Active Dynamic Variables */
+            /* --- 7 خيارات إضافية محسنة (8 - 14) لزيادة المرونة و التنوع --- */
+            --theme-8-primary: #d946ef;
+            --theme-8-primary-hover: #c026d3;
+            --theme-8-secondary: #f0abfc;
+            --theme-8-accent: #fdf4ff;
+            --theme-8-gradient: linear-gradient(135deg, #d946ef, #a21caf);
+            --theme-8-bg: #fef9ff;
+            --theme-8-surface: #ffffff;
+            --theme-8-text: #1e1b2e;
+            --theme-8-text-secondary: #4b4453;
+            --theme-8-shadow: rgba(217, 70, 239, 0.15);
+            
+            --theme-9-primary: #0ea5e9;
+            --theme-9-primary-hover: #0284c7;
+            --theme-9-secondary: #38bdf8;
+            --theme-9-accent: #f0f9ff;
+            --theme-9-gradient: linear-gradient(135deg, #0ea5e9, #0369a1);
+            --theme-9-bg: #f0f9ff;
+            --theme-9-surface: #ffffff;
+            --theme-9-text: #082f49;
+            --theme-9-text-secondary: #475569;
+            --theme-9-shadow: rgba(14, 165, 233, 0.15);
+            
+            --theme-10-primary: #84cc16;
+            --theme-10-primary-hover: #65a30d;
+            --theme-10-secondary: #bef264;
+            --theme-10-accent: #f7fee7;
+            --theme-10-gradient: linear-gradient(135deg, #84cc16, #4d7c0f);
+            --theme-10-bg: #f8faf8;
+            --theme-10-surface: #ffffff;
+            --theme-10-text: #1a2e05;
+            --theme-10-text-secondary: #3f5a1a;
+            --theme-10-shadow: rgba(132, 204, 22, 0.2);
+            
+            --theme-11-primary: #f43f5e;
+            --theme-11-primary-hover: #e11d48;
+            --theme-11-secondary: #fda4af;
+            --theme-11-accent: #fff1f2;
+            --theme-11-gradient: linear-gradient(135deg, #f43f5e, #be123c);
+            --theme-11-bg: #fff5f6;
+            --theme-11-surface: #ffffff;
+            --theme-11-text: #2c1319;
+            --theme-11-text-secondary: #5a3a42;
+            --theme-11-shadow: rgba(244, 63, 94, 0.15);
+            
+            --theme-12-primary: #14b8a6;
+            --theme-12-primary-hover: #0d9488;
+            --theme-12-secondary: #5eead4;
+            --theme-12-accent: #f0fdfa;
+            --theme-12-gradient: linear-gradient(135deg, #14b8a6, #0f766e);
+            --theme-12-bg: #f2fcfb;
+            --theme-12-surface: #ffffff;
+            --theme-12-text: #134e4a;
+            --theme-12-text-secondary: #2d6a64;
+            --theme-12-shadow: rgba(20, 184, 166, 0.15);
+            
+            --theme-13-primary: #a855f7;
+            --theme-13-primary-hover: #9333ea;
+            --theme-13-secondary: #d8b4fe;
+            --theme-13-accent: #faf5ff;
+            --theme-13-gradient: linear-gradient(135deg, #a855f7, #7e22ce);
+            --theme-13-bg: #fbfaff;
+            --theme-13-surface: #ffffff;
+            --theme-13-text: #2d1b3a;
+            --theme-13-text-secondary: #5a4a6b;
+            --theme-13-shadow: rgba(168, 85, 247, 0.2);
+            
+            --theme-14-primary: #facc15;
+            --theme-14-primary-hover: #eab308;
+            --theme-14-secondary: #fde047;
+            --theme-14-accent: #fefce8;
+            --theme-14-gradient: linear-gradient(135deg, #facc15, #ca8a04);
+            --theme-14-bg: #fffdf5;
+            --theme-14-surface: #ffffff;
+            --theme-14-text: #3b2a0a;
+            --theme-14-text-secondary: #6b5a2a;
+            --theme-14-shadow: rgba(250, 204, 21, 0.2);
+            
+            /* Defaults */
             --primary: var(--theme-1-primary);
             --primary-hover: var(--theme-1-primary-hover);
             --secondary: var(--theme-1-secondary);
@@ -107,7 +178,6 @@
             --app-text: var(--theme-1-text);
             --app-text-secondary: var(--theme-1-text-secondary);
             --app-shadow: var(--theme-1-shadow);
-            
             --border-color: rgba(0, 0, 0, 0.06);
             --radius-sm: 8px;
             --radius-md: 14px;
@@ -115,14 +185,7 @@
             --font-main: 'Noto Sans Arabic', sans-serif;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: var(--font-main);
-            -webkit-tap-highlight-color: transparent;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: var(--font-main); }
         body {
             background-color: #0f172a;
             color: #f8fafc;
@@ -131,16 +194,13 @@
             flex-direction: column;
             overflow-x: hidden;
         }
-
-        /* --- PRESENTATION TOP PANEL --- */
         .presentation-panel {
             background: linear-gradient(135deg, #1e293b, #0f172a);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
             padding: 16px 24px;
             z-index: 100;
             box-shadow: 0 4px 20px rgba(0,0,0,0.3);
         }
-
         .panel-header {
             display: flex;
             justify-content: space-between;
@@ -150,7 +210,6 @@
             max-width: 1400px;
             margin: 0 auto;
         }
-
         .pfe-badge {
             background: linear-gradient(90deg, #10b981, #3b82f6);
             padding: 4px 12px;
@@ -158,1408 +217,142 @@
             font-size: 11px;
             font-weight: 700;
             letter-spacing: 1px;
-            text-transform: uppercase;
             display: inline-block;
             margin-bottom: 4px;
         }
-
-        .panel-title h1 {
-            font-size: 20px;
-            font-weight: 800;
-            color: #ffffff;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .panel-title p {
-            font-size: 13px;
-            color: #94a3b8;
-            margin-top: 2px;
-        }
-
-        /* Theme Switches Container */
+        .panel-title h1 { font-size: 20px; font-weight: 800; display: flex; align-items: center; gap: 10px; color:white;}
+        .panel-title p { font-size: 13px; color: #94a3b8; margin-top: 2px; }
         .theme-selector-container {
             display: flex;
             align-items: center;
             gap: 12px;
-            background: rgba(255, 255, 255, 0.03);
+            background: rgba(255,255,255,0.03);
             padding: 8px 16px;
             border-radius: 50px;
             border: 1px solid rgba(255,255,255,0.06);
-        }
-
-        .theme-selector-label {
-            font-size: 13px;
-            font-weight: 600;
-            color: #cbd5e1;
-            white-space: nowrap;
-        }
-
-        .theme-buttons {
-            display: flex;
-            gap: 8px;
-        }
-
-        .theme-btn {
-            width: 32px;
-            height: 32px;
-            border-radius: 50%;
-            border: 2px solid #0f172a;
-            cursor: pointer;
-            position: relative;
-            transition: all 0.2s ease;
-            box-shadow: 0 0 0 2px rgba(255,255,255,0.1);
-        }
-
-        .theme-btn:hover {
-            transform: scale(1.15);
-        }
-
-        .theme-btn.active {
-            box-shadow: 0 0 0 2px #ffffff, 0 4px 10px rgba(0,0,0,0.4);
-            transform: scale(1.1);
-        }
-
-        .theme-btn::after {
-            content: attr(data-tooltip);
-            position: absolute;
-            bottom: -32px;
-            left: 50%;
-            transform: translateX(-50%) scale(0.8);
-            background: #1e293b;
-            color: white;
-            font-size: 10px;
-            padding: 2px 8px;
-            border-radius: 4px;
-            white-space: nowrap;
-            opacity: 0;
-            pointer-events: none;
-            transition: all 0.2s ease;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-            z-index: 1000;
-        }
-
-        .theme-btn:hover::after {
-            opacity: 1;
-            transform: translateX(-50%) scale(1);
-            bottom: -36px;
-        }
-
-        /* --- APP PREVIEW CANVAS WORKSPACE --- */
-        .demo-workspace {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 40px 20px;
-            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
-            position: relative;
-        }
-
-        /* Live Device Frame Wrapper Mockup (iPhone 14 style) */
-        .smartphone-mockup {
-            width: 393px;
-            height: 852px;
-            background: #000000;
-            border-radius: 55px;
-            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.7), 
-                        0 0 0 12px #1e293b, 
-                        0 0 0 13px #334155;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            border: 4px solid #000000;
-        }
-
-        /* Dynamic Island / Camera Notch */
-        .smartphone-notch {
-            position: absolute;
-            top: 12px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 110px;
-            height: 30px;
-            background: #000000;
-            border-radius: 20px;
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 14px;
-            pointer-events: none;
-        }
-
-        .notch-camera {
-            width: 10px;
-            height: 10px;
-            background: #111827;
-            border-radius: 50%;
-            box-shadow: inset 0 0 2px rgba(255,255,255,0.2);
-        }
-
-        /* Device Status Bar inside Phone View */
-        .device-status-bar {
-            height: 44px;
-            background-color: var(--app-surface);
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-end;
-            padding: 0 28px 8px 28px;
-            font-size: 12px;
-            font-weight: 600;
-            color: var(--app-text);
-            z-index: 999;
-            transition: background-color 0.3s, color 0.3s;
-        }
-
-        .status-left {
-            direction: ltr;
-        }
-        .status-right {
-            display: flex;
-            gap: 6px;
-            align-items: center;
-        }
-
-        /* --- MOBILE APP CONTENT INTERNALS --- */
-        .app-container {
-            flex: 1;
-            background-color: var(--app-bg);
-            color: var(--app-text);
-            display: flex;
-            flex-direction: column;
-            position: relative;
-            overflow: hidden;
-            transition: background-color 0.3s, color 0.3s;
-        }
-
-        /* App Screen Wrapper & State Management */
-        .app-screen {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: calc(100% - 68px); /* Height minus navbar */
-            overflow-y: auto;
-            padding: 16px;
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(15px);
-            transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), 
-                        transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-                        visibility 0.35s;
-            z-index: 10;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .app-screen.active {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-            z-index: 20;
-        }
-
-        /* Hide Scrollbars within Simulated Phone Frame */
-        .app-screen::-webkit-scrollbar {
-            width: 0px;
-            display: none;
-        }
-
-        /* --- APPMOBILE REUSABLE COMPONENT STYLES --- */
-        
-        /* Headers & Appbars */
-        .app-bar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .app-bar-title {
-            font-size: 18px;
-            font-weight: 800;
-            color: var(--app-text);
-        }
-
-        .app-bar-action {
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background: var(--app-surface);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--app-text);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-            cursor: pointer;
-            border: 1px solid var(--border-color);
-            transition: transform 0.2s;
-        }
-        .app-bar-action:active {
-            transform: scale(0.9);
-        }
-
-        /* Reusable UI Elements */
-        .btn-primary {
-            background: var(--gradient);
-            color: #ffffff !important;
-            border: none;
-            padding: 14px 20px;
-            border-radius: var(--radius-md);
-            font-size: 14px;
-            font-weight: 700;
-            cursor: pointer;
-            width: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            box-shadow: 0 4px 12px var(--app-shadow);
-            transition: all 0.2s ease;
-        }
-
-        .btn-primary:active {
-            transform: scale(0.97);
-            box-shadow: 0 2px 6px var(--app-shadow);
-        }
-
-        .btn-secondary {
-            background: var(--accent);
-            color: var(--primary);
-            border: 1px solid rgba(0, 0, 0, 0.02);
-            padding: 12px 20px;
-            border-radius: var(--radius-md);
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            width: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            transition: all 0.2s ease;
-        }
-
-        /* --- BOTTOM NAVIGATION BAR --- */
-        .bottom-nav {
-            height: 68px;
-            background-color: var(--app-surface);
-            border-top: 1px solid var(--border-color);
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            padding: 0 10px 12px 10px; /* offset for home indicator simulation */
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            z-index: 999;
-            box-shadow: 0 -4px 20px rgba(0,0,0,0.03);
-            transition: background-color 0.3s, border-color 0.3s;
-        }
-
-        .nav-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: var(--app-text-secondary);
-            cursor: pointer;
-            flex: 1;
-            height: 100%;
-            gap: 4px;
-            transition: all 0.2s ease;
-            position: relative;
-        }
-
-        .nav-item i {
-            font-size: 18px;
-            transition: transform 0.2s;
-        }
-
-        .nav-item span {
-            font-size: 10px;
-            font-weight: 600;
-        }
-
-        .nav-item.active {
-            color: var(--primary);
-        }
-
-        .nav-item.active i {
-            transform: translateY(-2px);
-        }
-
-        /* Home Indicator Line iPhone bar simulation */
-        .phone-home-indicator {
-            position: absolute;
-            bottom: 4px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 130px;
-            height: 4px;
-            background: rgba(0, 0, 0, 0.2);
-            border-radius: 2px;
-            z-index: 1000;
-            pointer-events: none;
-        }
-        body.dark-active .phone-home-indicator {
-            background: rgba(255, 255, 255, 0.2);
-        }
-
-
-        /* ========================================================
-           SCREEN SPECIFIC CUSTOM WIDGETS
-        ======================================================== */
-
-        /* --- SCREEN 1: HOME --- */
-        .welcome-section {
-            margin-bottom: 20px;
-        }
-        .welcome-section h3 {
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--app-text-secondary);
-        }
-        .welcome-section h2 {
-            font-size: 20px;
-            font-weight: 800;
-            color: var(--app-text);
-            margin-top: 2px;
-        }
-
-        /* Search Hero Card */
-        .home-search-trigger {
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius-md);
-            padding: 14px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: var(--app-text-secondary);
-            font-size: 13px;
-            cursor: pointer;
-            margin-bottom: 20px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-        }
-
-        /* Categories List Horizontal Scroll */
-        .categories-wrapper {
-            margin: 0 -16px 22px -16px;
-            padding: 0 16px;
-            display: flex;
-            gap: 10px;
-            overflow-x: auto;
-        }
-        .categories-wrapper::-webkit-scrollbar { display: none; }
-        
-        .category-chip {
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            padding: 8px 16px;
-            border-radius: 30px;
-            font-size: 12px;
-            font-weight: 600;
-            white-space: nowrap;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            cursor: pointer;
-            color: var(--app-text-secondary);
-            transition: all 0.2s;
-        }
-        .category-chip.active {
-            background: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-        }
-
-        /* Feed Animal Listing Cards */
-        .section-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 14px;
-        }
-        .section-header h4 {
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--app-text);
-        }
-        .section-header a {
-            font-size: 12px;
-            font-weight: 600;
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        .listings-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 12px;
-        }
-
-        .animal-card {
-            background: var(--app-surface);
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-color);
-            overflow: hidden;
-            cursor: pointer;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
-            transition: transform 0.2s, box-shadow 0.2s;
-            position: relative;
-        }
-        .animal-card:active {
-            transform: scale(0.97);
-        }
-        .card-image-box {
-            height: 110px;
-            background-color: #e2e8f0;
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #94a3b8;
-            font-size: 24px;
-        }
-        body.dark-active .card-image-box {
-            background-color: #1e293b;
-        }
-        .card-badge {
-            position: absolute;
-            top: 8px;
-            right: 8px;
-            background: rgba(0, 0, 0, 0.6);
-            color: #ffffff;
-            font-size: 9px;
-            font-weight: 700;
-            padding: 2px 6px;
-            border-radius: 4px;
-            backdrop-filter: blur(2px);
-        }
-        .card-details {
-            padding: 10px;
-        }
-        .card-title {
-            font-size: 13px;
-            font-weight: 700;
-            color: var(--app-text);
-            margin-bottom: 4px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-        .card-meta {
-            font-size: 10px;
-            color: var(--app-text-secondary);
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            margin-bottom: 8px;
-        }
-        .card-price-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .card-price {
-            font-size: 14px;
-            font-weight: 800;
-            color: var(--primary);
-        }
-
-        /* --- SCREEN 2: DETAILS --- */
-        .detail-gallery {
-            height: 200px;
-            background: #e2e8f0;
-            border-radius: var(--radius-md);
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 40px;
-            color: #94a3b8;
-            position: relative;
-        }
-        body.dark-active .detail-gallery { background: #1e293b; }
-        
-        .gallery-dots {
-            position: absolute;
-            bottom: 12px;
-            display: flex;
-            gap: 4px;
-        }
-        .dot { width: 6px; height: 6px; background: rgba(255,255,255,0.4); border-radius: 50%; }
-        .dot.active { width: 14px; height: 6px; background: #ffffff; border-radius: 30px; }
-
-        .detail-info-block {
-            background: var(--app-surface);
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-color);
-            padding: 16px;
-            margin-bottom: 16px;
-        }
-        .detail-header-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 10px;
-        }
-        .detail-title { font-size: 18px; font-weight: 800; }
-        .detail-price { font-size: 18px; font-weight: 800; color: var(--primary); }
-        .detail-location { font-size: 12px; color: var(--app-text-secondary); display: flex; align-items: center; gap: 4px; }
-        
-        .divider { height: 1px; background: var(--border-color); margin: 12px 0; }
-        
-        .specs-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-        }
-        .spec-item {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 12px;
-            color: var(--app-text-secondary);
-        }
-        .spec-item i { color: var(--primary); width: 16px; }
-
-        .seller-profile-row {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-        .seller-avatar {
-            width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--primary);
-            display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px;
-        }
-        .seller-name { font-size: 13px; font-weight: 700; }
-        .seller-badge { font-size: 10px; color: #10b981; font-weight: 600; }
-
-        .sticky-action-bar {
-            margin-top: auto;
-            padding-top: 10px;
-        }
-
-        /* --- SCREEN 3: SEARCH & FILTERS --- */
-        .search-box-input {
-            position: relative;
-            margin-bottom: 16px;
-        }
-        .search-box-input input {
-            width: 100%;
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius-md);
-            padding: 12px 40px 12px 14px;
-            font-size: 13px;
-            color: var(--app-text);
-            outline: none;
-        }
-        .search-box-input i {
-            position: absolute;
-            right: 14px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--app-text-secondary);
-        }
-        
-        .filter-section {
-            margin-bottom: 18px;
-        }
-        .filter-label {
-            font-size: 13px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: var(--app-text);
-        }
-        .filter-chips-row {
-            display: flex;
-            gap: 8px;
             flex-wrap: wrap;
         }
-        .range-inputs {
-            display: flex;
-            gap: 10px;
+        .theme-selector-label { font-size: 13px; font-weight: 600; color: #cbd5e1; white-space: nowrap; }
+        .theme-buttons { display: flex; gap: 8px; flex-wrap: wrap; max-width: 500px; }
+        .theme-btn {
+            width: 32px; height: 32px; border-radius: 50%; border: 2px solid #0f172a;
+            cursor: pointer; transition: all 0.2s ease; box-shadow: 0 0 0 2px rgba(255,255,255,0.1);
         }
-        .range-box {
-            flex: 1;
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius-sm);
-            padding: 8px 12px;
-            font-size: 12px;
-            display: flex;
-            justify-content: space-between;
+        .theme-btn:hover { transform: scale(1.15); }
+        .theme-btn.active { box-shadow: 0 0 0 2px #ffffff, 0 4px 10px rgba(0,0,0,0.4); transform: scale(1.1); }
+        .demo-workspace {
+            flex: 1; display: flex; justify-content: center; align-items: center;
+            padding: 40px 20px; background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
         }
-        .range-box span { color: var(--app-text-secondary); }
-
-        /* --- SCREEN 4: CHECKOUT --- */
-        .checkout-item-card {
-            background: var(--app-surface);
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-color);
-            padding: 12px;
-            display: flex;
-            gap: 12px;
-            margin-bottom: 16px;
+        .smartphone-mockup {
+            width: 393px; height: 852px; background: #000000; border-radius: 55px;
+            box-shadow: 0 25px 70px rgba(0,0,0,0.7), 0 0 0 12px #1e293b, 0 0 0 13px #334155;
+            position: relative; overflow: hidden; display: flex; flex-direction: column; border: 4px solid #000;
         }
-        .checkout-thumb {
-            width: 70px; height: 70px; background: #e2e8f0; border-radius: var(--radius-sm);
-            display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 20px;
+        .smartphone-notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 110px; height: 30px; background: #000; border-radius: 20px; z-index: 9999; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; pointer-events: none; }
+        .device-status-bar { height: 44px; background-color: var(--app-surface); display: flex; justify-content: space-between; align-items: flex-end; padding: 0 28px 8px 28px; font-size: 12px; font-weight: 600; color: var(--app-text); transition: background-color 0.3s, color 0.3s; z-index: 99; }
+        .app-container { flex: 1; background-color: var(--app-bg); color: var(--app-text); display: flex; flex-direction: column; position: relative; overflow: hidden; transition: background-color 0.3s, color 0.3s; }
+        .app-screen {
+            position: absolute; top: 0; left: 0; width: 100%; height: calc(100% - 68px);
+            overflow-y: auto; padding: 16px; opacity: 0; visibility: hidden;
+            transform: translateY(15px); transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), transform 0.35s, visibility 0.35s;
+            z-index: 10; display: flex; flex-direction: column;
         }
-        body.dark-active .checkout-thumb { background: #1e293b; }
-        .checkout-info h5 { font-size: 14px; font-weight: 700; }
-        .checkout-info p { font-size: 11px; color: var(--app-text-secondary); margin: 2px 0 6px 0; }
-
-        .invoice-card {
-            background: var(--app-surface);
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-color);
-            padding: 16px;
-            margin-bottom: 16px;
+        .app-screen.active { opacity: 1; visibility: visible; transform: translateY(0); z-index: 20; }
+        .app-screen::-webkit-scrollbar { display: none; }
+        .app-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border-color); }
+        .btn-primary {
+            background: var(--gradient); color: #ffffff !important; border: none; padding: 14px 20px;
+            border-radius: var(--radius-md); font-size: 14px; font-weight: 700; cursor: pointer; width: 100%;
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            box-shadow: 0 4px 12px var(--app-shadow); transition: all 0.2s ease;
         }
-        .invoice-row {
-            display: flex;
-            justify-content: space-between;
-            font-size: 12px;
-            color: var(--app-text-secondary);
-            margin-bottom: 8px;
+        .btn-primary:active { transform: scale(0.97); }
+        .bottom-nav {
+            height: 68px; background-color: var(--app-surface); border-top: 1px solid var(--border-color);
+            display: flex; justify-content: space-around; align-items: center; padding: 0 10px 12px 10px;
+            position: absolute; bottom: 0; left: 0; width: 100%; z-index: 999;
         }
-        .invoice-row.total {
-            font-size: 15px;
-            font-weight: 800;
-            color: var(--app-text);
-            border-top: 1px dashed var(--border-color);
-            padding-top: 10px;
-            margin-bottom: 0;
-        }
-
-        .payment-method-selector {
-            background: var(--app-surface);
-            border: 2px solid var(--primary);
-            border-radius: var(--radius-md);
-            padding: 14px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            cursor: pointer;
-            margin-bottom: 16px;
-        }
-        .payment-radio { width: 16px; height: 16px; border-radius: 50%; border: 4px solid var(--primary); }
-
-        /* --- SCREEN 5: PAYMENT PROOF --- */
-        .bank-details-box {
-            background: var(--accent);
-            border: 1px dashed rgba(0,0,0,0.06);
-            border-radius: var(--radius-md);
-            padding: 14px;
-            margin-bottom: 20px;
-        }
-        .bank-details-box p { font-size: 12px; color: var(--app-text-secondary); margin-bottom: 4px; }
-        .bank-details-box strong { font-size: 14px; color: var(--primary); font-weight: 700; }
-
-        .upload-dropzone {
-            border: 2px dashed var(--primary);
-            background: var(--app-surface);
-            border-radius: var(--radius-md);
-            padding: 30px 16px;
-            text-align: center;
-            cursor: pointer;
-            margin-bottom: 20px;
-            transition: background 0.2s;
-        }
-        .upload-dropzone i { font-size: 32px; color: var(--primary); margin-bottom: 10px; }
-        .upload-dropzone h4 { font-size: 13px; font-weight: 700; }
-        .upload-dropzone p { font-size: 10px; color: var(--app-text-secondary); margin-top: 4px; }
-
-        .status-tracking-box {
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius-md);
-            padding: 14px;
-        }
-        .track-node {
-            display: flex;
-            gap: 12px;
-            position: relative;
-            padding-bottom: 20px;
-        }
-        .track-node:last-child { padding-bottom: 0; }
-        .track-node::before {
-            content: ''; position: absolute; top: 18px; right: 8px; bottom: 0; width: 2px; background: var(--border-color);
-        }
-        .track-node:last-child::before { display: none; }
-        
-        .track-dot { width: 18px; height: 18px; border-radius: 50%; background: #e2e8f0; border: 4px solid var(--app-surface); z-index: 2; position: relative; }
-        body.dark-active .track-dot { background: #334155; }
+        .nav-item { display: flex; flex-direction: column; align-items: center; color: var(--app-text-secondary); cursor: pointer; flex: 1; gap: 4px; }
+        .nav-item.active { color: var(--primary); }
+        .listings-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .animal-card { background: var(--app-surface); border-radius: var(--radius-md); border: 1px solid var(--border-color); overflow: hidden; cursor: pointer; transition: transform 0.2s; }
+        .animal-card:active { transform: scale(0.97); }
+        .card-image-box { height: 110px; background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 24px; position: relative; }
+        .card-details { padding: 10px; }
+        .detail-info-block { background: var(--app-surface); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 16px; margin-bottom: 16px; }
+        .specs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .upload-dropzone { border: 2px dashed var(--primary); background: var(--app-surface); border-radius: var(--radius-md); padding: 30px 16px; text-align: center; cursor: pointer; margin-bottom: 20px; }
+        .group-card { background: var(--app-surface); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 16px; margin-bottom: 16px; }
+        .progress-bar-bg { height: 8px; background: #e2e8f0; border-radius: 10px; overflow: hidden; }
+        .progress-bar-fill { height: 100%; background: var(--gradient); width: 65%; border-radius: 10px; }
+        .profile-header-card { background: var(--gradient); border-radius: var(--radius-md); padding: 20px; color: #ffffff; text-align: center; margin-bottom: 16px; }
+        .track-node { display: flex; gap: 12px; position: relative; padding-bottom: 20px; }
+        .track-dot { width: 18px; height: 18px; border-radius: 50%; background: #e2e8f0; border: 4px solid var(--app-surface); position: relative; z-index: 2; }
         .track-node.done .track-dot { background: var(--primary); }
-        .track-node.done::before { background: var(--primary); }
-        
-        .track-content h5 { font-size: 12px; font-weight: 700; }
-        .track-content p { font-size: 10px; color: var(--app-text-secondary); }
-
-        /* --- SCREEN 6: GROUP BUYING --- */
-        .group-card {
-            background: var(--app-surface);
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-color);
-            padding: 16px;
-            margin-bottom: 16px;
-        }
-        .progress-container {
-            margin: 12px 0;
-        }
-        .progress-bar-bg {
-            height: 8px; background: #e2e8f0; border-radius: 10px; overflow: hidden; position: relative;
-        }
-        body.dark-active .progress-bar-bg { background: #1e293b; }
-        .progress-bar-fill {
-            height: 100%; background: var(--gradient); width: 65%; border-radius: 10px;
-        }
-        .progress-labels { display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; margin-top: 4px;}
-        
-        .timer-badge {
-            background: #fff7ed; color: #ea580c; font-size: 11px; padding: 4px 8px; border-radius: 6px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;
-        }
-        body.dark-active .timer-badge { background: rgba(234,88,12,0.15); }
-
-        /* --- SCREEN 7: PROFILE --- */
-        .profile-header-card {
-            background: var(--gradient);
-            border-radius: var(--radius-md);
-            padding: 20px;
-            color: #ffffff;
-            text-align: center;
-            margin-bottom: 16px;
-            box-shadow: 0 4px 14px var(--app-shadow);
-        }
-        .profile-pic {
-            width: 64px; height: 64px; border-radius: 50%; background: rgba(255,255,255,0.2); margin: 0 auto 10px auto;
-            display: flex; align-items: center; justify-content: center; font-size: 24px; border: 2px solid #ffffff;
-        }
-        .profile-stats-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius-md);
-            padding: 12px;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-        .stat-box h4 { font-size: 16px; font-weight: 800; color: var(--primary); }
-        .stat-box p { font-size: 10px; color: var(--app-text-secondary); }
-        .stat-box:not(:last-child) { border-left: 1px solid var(--border-color); }
-
-        .menu-list {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-        .menu-item {
-            background: var(--app-surface);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius-md);
-            padding: 12px 14px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            cursor: pointer;
-            font-size: 13px;
-            font-weight: 600;
-            transition: background 0.2s;
-        }
-        .menu-item i:first-child { color: var(--primary); width: 18px; }
-        .menu-item i:last-child { margin-right: auto; color: var(--app-text-secondary); font-size: 11px; }
-
-        /* FAKE LOADING SKELETON ANIMATION SIMULATION */
-        .skeleton {
-            animation: skeleton-loading 1.5s infinite linear;
-            background-image: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0) 100%);
-            background-size: 200% 100%;
-        }
-        body.dark-active .skeleton {
-            background-image: linear-gradient(90deg, rgba(21,31,50,0) 0%, rgba(255,255,255,0.05) 50%, rgba(21,31,50,0) 100%);
-        }
-        @keyframes skeleton-loading {
-            0% { background-position: 100% 0; }
-            100% { background-position: -100% 0; }
-        }
+        body.dark-active .card-image-box { background-color: #1e293b; }
     </style>
 </head>
 <body>
-
     <header class="presentation-panel">
         <div class="panel-header">
             <div class="panel-title">
-                <span class="pfe-badge">PROJET DE FIN D'ÉTUDES (PFE)</span>
-                <h1><i class="fa-solid from-fa fa-layer-group"></i> منصة المربط ALMARBAT - لوحة العرض التفاعلية</h1>
-                <p>محاكاة نموذج التطبيق الموجه للمشرفين والأساتذة لتصفح سمات التصميم والهندسة الأمامية المتجاوبة</p>
+                <span class="pfe-badge">PFE SUPER DASHBOARD</span>
+                <h1><i class="fa-solid fa-layer-group"></i> منصة المربط ALMARBAT | 14 لون تفاعلي</h1>
+                <p>اختر الرقم من 1 إلى 14 لتبديل الثيم فورياً - واجهة كاملة مع خاصية الدفع والمجموعات</p>
             </div>
-            
             <div class="theme-selector-container">
-                <span class="theme-selector-label">تغيير السمة الفورية (7 خيارات):</span>
-                <div class="theme-buttons">
-                    <button class="theme-btn active" onclick="switchTheme(1, this)" style="background-color: #10b981;" data-tooltip="1. ستايل زراعي (افتراضي)"></button>
-                    <button class="theme-btn" onclick="switchTheme(2, this)" style="background-color: #b45309;" data-tooltip="2. ستايل صحراوي موريتاني"></button>
-                    <button class="theme-btn" onclick="switchTheme(3, this)" style="background-color: #2563eb;" data-tooltip="3. ستايل تقني فينتك"></button>
-                    <button class="theme-btn" onclick="switchTheme(4, this)" style="background-color: #1e293b;" data-tooltip="4. الوضع الليلي الفاخر"></button>
-                    <button class="theme-btn" onclick="switchTheme(5, this)" style="background-color: #f97316;" data-tooltip="5. ستايل الأسواق المفتوحة"></button>
-                    <button class="theme-btn" onclick="switchTheme(6, this)" style="background-color: #7c3aed;" data-tooltip="6. السمة الملكية الفاخرة"></button>
-                    <button class="theme-btn" onclick="switchTheme(7, this)" style="background-color: #dc2626;" data-tooltip="7. سمة التنبيه والعروض الحصرية"></button>
-                </div>
+                <span class="theme-selector-label">اختر الثيم عبر رقمه :</span>
+                <div class="theme-buttons" id="dynamicThemeButtons"></div>
             </div>
         </div>
     </header>
-
     <main class="demo-workspace">
-        
         <div class="smartphone-mockup">
-            <div class="smartphone-notch">
-                <div style="width: 4px; height: 4px; background: #222; border-radius: 50%;"></div>
-                <div class="notch-camera"></div>
-            </div>
-            
-            <div class="device-status-bar">
-                <div class="status-left">19:34</div>
-                <div class="status-right">
-                    <i class="fa-solid fa-signal"></i>
-                    <i class="fa-solid fa-wifi"></i>
-                    <i class="fa-solid fa-battery-three-quarters"></i>
-                </div>
-            </div>
-
+            <div class="smartphone-notch"><div style="width:4px;height:4px;background:#222;border-radius:50%"></div><div class="notch-camera"></div></div>
+            <div class="device-status-bar"><div class="status-left">19:34</div><div class="status-right"><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-three-quarters"></i></div></div>
             <div class="app-container" id="appContainer">
-
-                <div class="app-screen active" id="screen-home">
-                    <div class="app-bar">
-                        <div class="app-bar-action"><i class="fa-solid fa-bars"></i></div>
-                        <div class="app-bar-title">المربط</div>
-                        <div class="app-bar-action" onclick="navigateTo('screen-profile')"><i class="fa-solid fa-bell"></i></div>
-                    </div>
-
-                    <div class="welcome-section">
-                        <h3>أهلاً بك، في نواكشوط 👋</h3>
-                        <h2>ابحث عن الأضحية المناسبة</h2>
-                    </div>
-
-                    <div class="home-search-trigger" onclick="navigateTo('screen-search')">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <span>ابحث بنوع الماشية، السعر، أو المدينة...</span>
-                    </div>
-
-                    <div class="categories-wrapper">
-                        <div class="category-chip active"><i class="fa-solid fa-cow"></i> الكل</div>
-                        <div class="category-chip"><i class="fa-solid fa-sheep"></i> أغنام</div>
-                        <div class="category-chip"><i class="fa-solid fa-cheese"></i> ماعز</div>
-                        <div class="category-chip"><i class="fa-solid fa-camel"></i> إبل</div>
-                        <div class="category-chip"><i class="fa-solid fa-dna"></i> أبقار</div>
-                    </div>
-
-                    <div class="section-header">
-                        <h4>المواشي المتاحة للبيع المباشر</h4>
-                        <a href="#" onclick="navigateTo('screen-search')">عرض الكل</a>
-                    </div>
-
-                    <div class="listings-grid">
-                        <div class="animal-card" onclick="openAnimalDetails('كباش تيدم الفاخرة', '3,200 MRU', 'نعجة ممتازة للتربية والإنتاج من سلالات محلية نقية ومحصنة بالكامل بمقاطعة تفرغ زينة.', 'غنم تيدم', 'تفرغ زينة، نواكشوط')">
-                            <div class="card-image-box skeleton">
-                                <i class="fa-solid fa-sheep"></i>
-                                <span class="card-badge">ممتاز</span>
-                            </div>
-                            <div class="card-details">
-                                <div class="card-title">كباش تيدم الفاخرة</div>
-                                <div class="card-meta"><i class="fa-solid fa-location-dot"></i> تفرغ زينة</div>
-                                <div class="card-price-row">
-                                    <span class="card-price">3200 MRU</span>
-                                    <i class="fa-regular fa-heart" style="color: var(--app-text-secondary);"></i>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="animal-card" onclick="openAnimalDetails('إبل المذرذرة الأصلية', '24,500 MRU', 'حاشي صغير ممتاز للمناسبات والولائم من أفضل مراعي ولاية الترارزة.', 'إبل مجاهيم', 'المذرذرة، الترارزة')">
-                            <div class="card-image-box skeleton">
-                                <i class="fa-solid fa-camel"></i>
-                                <span class="card-badge">حاشي</span>
-                            </div>
-                            <div class="card-details">
-                                <div class="card-title">إبل المذرذرة الأصلية</div>
-                                <div class="card-meta"><i class="fa-solid fa-location-dot"></i> المذرذرة</div>
-                                <div class="card-price-row">
-                                    <span class="card-price">24500 MRU</span>
-                                    <i class="fa-regular fa-heart" style="color: var(--app-text-secondary);"></i>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="animal-card" onclick="openAnimalDetails('بقر هولشتاين هجين', '18,000 MRU', 'بقرة حلوب هجينة إنتاج يومي ممتاز من الحليب الطازج، مطعمة ضد الأوبئة الموسيمية.', 'أبقار منتجة', 'عرفات، نواكشوط')">
-                            <div class="card-image-box skeleton">
-                                <i class="fa-solid fa-cow"></i>
-                            </div>
-                            <div class="card-details">
-                                <div class="card-title">بقر هولشتاين هجين</div>
-                                <div class="card-meta"><i class="fa-solid fa-location-dot"></i> عرفات</div>
-                                <div class="card-price-row">
-                                    <span class="card-price">18000 MRU</span>
-                                    <i class="fa-regular fa-heart" style="color: var(--app-text-secondary);"></i>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="animal-card" onclick="openAnimalDetails('ماعز مرابطي أصيل', '2,100 MRU', 'تيس ماعز مرابطي أصيل بوزن وحجم ممتاز مناسب للذبح الفوري والتوصيل للمنازل.', 'ماعز بلدي', 'دار النعيم، نواكشوط')">
-                            <div class="card-image-box skeleton">
-                                <i class="fa-solid fa-cheese"></i>
-                            </div>
-                            <div class="card-details">
-                                <div class="card-title">ماعز مرابطي أصيل</div>
-                                <div class="card-meta"><i class="fa-solid fa-location-dot"></i> دار النعيم</div>
-                                <div class="card-price-row">
-                                    <span class="card-price">2100 MRU</span>
-                                    <i class="fa-regular fa-heart" style="color: var(--app-text-secondary);"></i>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="app-screen" id="screen-details">
-                    <div class="app-bar">
-                        <div class="app-bar-action" onclick="navigateTo('screen-home')"><i class="fa-solid fa-arrow-right"></i></div>
-                        <div class="app-bar-title">تفاصيل الأضحية</div>
-                        <div class="app-bar-action"><i class="fa-solid fa-share-nodes"></i></div>
-                    </div>
-
-                    <div class="detail-gallery skeleton">
-                        <i id="detail-fallback-icon" class="fa-solid fa-sheep"></i>
-                        <div class="gallery-dots">
-                            <div class="dot active"></div>
-                            <div class="dot"></div>
-                            <div class="dot"></div>
-                        </div>
-                    </div>
-
-                    <div class="detail-info-block">
-                        <div class="detail-header-row">
-                            <div>
-                                <h3 class="detail-title" id="dyn-title">كباش تيدم الفاخرة</h3>
-                                <div class="detail-location" id="dyn-location"><i class="fa-solid fa-location-dot"></i> تفرغ زينة، نواكشوط</div>
-                            </div>
-                            <div class="detail-price" id="dyn-price">3,200 MRU</div>
-                        </div>
-                        
-                        <div class="divider"></div>
-                        
-                        <div class="specs-grid">
-                            <div class="spec-item"><i class="fa-solid fa-weight-hanging"></i> <span>الوزن التقديري: 45 كجم</span></div>
-                            <div class="spec-item"><i class="fa-solid fa-calendar-day"></i> <span>العمر: 18 شهر</span></div>
-                            <div class="spec-item"><i class="fa-solid fa-shield-halved"></i> <span>الحالة الصحية: ممتاز</span></div>
-                            <div class="spec-item"><i class="fa-solid fa-tags"></i> <span id="dyn-breed">السلالة: تيدم المحلي</span></div>
-                        </div>
-                    </div>
-
-                    <div class="detail-info-block">
-                        <h4 style="font-size: 13px; font-weight:700; margin-bottom: 6px;">الوصف والتفاصيل</h4>
-                        <p id="dyn-description" style="font-size: 12px; color: var(--app-text-secondary); line-height: 1.6;">
-                            نعجة ممتازة للتربية والإنتاج من سلالات محلية نقية ومحصنة بالكامل بمقاطعة تفرغ زينة.
-                        </p>
-                    </div>
-
-                    <div class="detail-info-block seller-profile-row">
-                        <div class="seller-avatar">أ م</div>
-                        <div>
-                            <div class="seller-name">أحمد محمود ولد محمد</div>
-                            <div class="seller-badge"><i class="fa-solid fa-circle-check"></i> بائع موثق بالمنصة</div>
-                        </div>
-                        <div style="margin-right: auto; background: var(--accent); width: 32px; height: 32px; border-radius: 50%; display: flex; align-items:center; justify-content: center; color: var(--primary);">
-                            <i class="fa-solid fa-phone"></i>
-                        </div>
-                    </div>
-
-                    <div class="sticky-action-bar">
-                        <button class="btn-primary" onclick="proceedToCheckout()"><i class="fa-solid fa-basket-shopping"></i> الانتقال للشراء الفوري</button>
-                    </div>
-                </div>
-
-
-                <div class="app-screen" id="screen-search">
-                    <div class="app-bar">
-                        <div class="app-bar-action" onclick="navigateTo('screen-home')"><i class="fa-solid fa-arrow-right"></i></div>
-                        <div class="app-bar-title">البحث المتقدم والمصفّيات</div>
-                        <div class="app-bar-action"><i class="fa-solid fa-rotate-right"></i></div>
-                    </div>
-
-                    <div class="search-box-input">
-                        <input type="text" placeholder="ما الذي تبحث عنه اليوم؟..." value="غنم كباش فاخر">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </div>
-
-                    <div class="filter-section">
-                        <div class="filter-label">نوع المواشي الفئة</div>
-                        <div class="filter-chips-row">
-                            <div class="category-chip active">أغنام</div>
-                            <div class="category-chip">أبقار</div>
-                            <div class="category-chip">إبل ومجاهيم</div>
-                            <div class="category-chip">ماعز بلدي</div>
-                        </div>
-                    </div>
-
-                    <div class="filter-section">
-                        <div class="filter-label">نطاق السعر التقديري (MRU)</div>
-                        <div class="range-inputs">
-                            <div class="range-box"><span>من:</span> <strong>1,500</strong></div>
-                            <div class="range-box"><span>إلى:</span> <strong>8,000</strong></div>
-                        </div>
-                    </div>
-
-                    <div class="filter-section">
-                        <div class="filter-label">الولاية والمقاطعة الإقليمية</div>
-                        <div class="filter-chips-row">
-                            <div class="category-chip active">نواكشوط الغربية</div>
-                            <div class="category-chip">نواكشوط الشمالية</div>
-                            <div class="category-chip">داخلت نواذيبو</div>
-                            <div class="category-chip">الترارزة</div>
-                            <div class="category-chip">الحوض الشرقي</div>
-                        </div>
-                    </div>
-
-                    <div class="filter-section">
-                        <div class="filter-label">خيارات ومميزات إضافية</div>
-                        <label style="display: flex; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 8px;">
-                            <input type="checkbox" checked style="accent-color: var(--primary);"> يشمل خدمة الذبح والتقطيع والتغليف
-                        </label>
-                        <label style="display: flex; align-items: center; gap: 8px; font-size: 12px;">
-                            <input type="checkbox" checked style="accent-color: var(--primary);"> متاح للتوصيل المباشر لباب المنزل
-                        </label>
-                    </div>
-
-                    <button class="btn-primary" style="margin-top: auto;" onclick="navigateTo('screen-home')">تطبيق المصفّيات وإظهار النتائج</button>
-                </div>
-
-
-                <div class="app-screen" id="screen-checkout">
-                    <div class="app-bar">
-                        <div class="app-bar-action" onclick="navigateTo('screen-details')"><i class="fa-solid fa-arrow-right"></i></div>
-                        <div class="app-bar-title">مراجعة الفاتورة والدفع</div>
-                        <div></div>
-                    </div>
-
-                    <div class="checkout-item-card">
-                        <div class="checkout-thumb">
-                            <i id="checkout-fallback-icon" class="fa-solid fa-sheep"></i>
-                        </div>
-                        <div class="checkout-info">
-                            <h5 id="checkout-dyn-title">كباش تيدم الفاخرة</h5>
-                            <p id="checkout-dyn-breed">الفئة: غنم تيدم</p>
-                            <span style="font-size: 13px; font-weight:800; color: var(--primary);" id="checkout-dyn-price">3200 MRU</span>
-                        </div>
-                    </div>
-
-                    <div class="filter-label">طريقة الدفع المعتمدة بالمنصة</div>
-                    <div class="payment-method-selector">
-                        <div class="payment-radio"></div>
-                        <div>
-                            <div style="font-size: 13px; font-weight: 700;">تحويل بنكي / مصرفي محلي مباشر</div>
-                            <div style="font-size: 10px; color: var(--app-text-secondary);">السدادي، بنك بمي، مصرف الأمان وغيرهم</div>
-                        </div>
-                        <i class="fa-solid fa-building-columns" style="margin-right: auto; color: var(--primary);"></i>
-                    </div>
-
-                    <div class="invoice-card">
-                        <div class="invoice-row"><span>سعر الأضحية الأساسي</span><span id="invoice-base">3200 MRU</span></div>
-                        <div class="invoice-row"><span>رسوم النقل والتوصيل (نواكشوط)</span><span>350 MRU</span></div>
-                        <div class="invoice-row"><span>خدمات التجهيز الاختيارية</span><span>0 MRU</span></div>
-                        <div class="invoice-row total"><span>الإجمالي النهائي المستحق</span><span id="invoice-total">3550 MRU</span></div>
-                    </div>
-
-                    <div style="background: rgba(234, 179, 8, 0.08); border: 1px solid rgba(234, 179, 8, 0.2); border-radius: var(--radius-sm); padding: 10px; font-size: 11px; color: #a16207; display:flex; gap: 8px; margin-bottom: 16px;">
-                        <i class="fa-solid fa-circle-info" style="margin-top: 2px;"></i>
-                        <p>بعد الضغط على تأكيد الطلب، سيتم توجيهك فورا لصفحة رفع وصل التحويل والتحقق لتأكيد عمليتك بنجاح.</p>
-                    </div>
-
-                    <button class="btn-primary" style="margin-top: auto;" onclick="navigateTo('screen-payment')">تأكيد حجز الطلب والذهاب لرفع الإيصال</button>
-                </div>
-
-
-                <div class="app-screen" id="screen-payment">
-                    <div class="app-bar">
-                        <div class="app-bar-action" onclick="navigateTo('screen-checkout')"><i class="fa-solid fa-arrow-right"></i></div>
-                        <div class="app-bar-title">إثبات وإيصال التحويل</div>
-                        <div></div>
-                    </div>
-
-                    <div class="bank-details-box">
-                        <p>برجاء تحويل المبلغ إلى أحد حسابات المنصة الرسمية التالية:</p>
-                        <div style="margin-top: 8px; display:flex; justify-content: space-between; font-size: 12px;">
-                            <span>بنك مسقط (Masrifi):</span>
-                            <strong>2394-8493-2943</strong>
-                        </div>
-                        <div style="margin-top: 4px; display:flex; justify-content: space-between; font-size: 12px;">
-                            <span>بنك الأمان (BAMIS):</span>
-                            <strong>9034-1124-4421</strong>
-                        </div>
-                    </div>
-
-                    <div class="filter-label">ارفع صورة من إشعار الدفع البنكي</div>
-                    <div class="upload-dropzone" onclick="simulateFileUpload()">
-                        <i class="fa-solid fa-cloud-arrow-up" id="upload-icon"></i>
-                        <h4 id="upload-status">اضغط هنا لاختيار صورة الوصل المالي</h4>
-                        <p id="upload-subtext">صيغ الملفات المقبولة: JPG, PNG كحد أقصى 5 ميجا بايت</p>
-                    </div>
-
-                    <div class="filter-label" style="margin-top: 10px;">حالة المعاملة الحالية للطلب</div>
-                    <div class="status-tracking-box">
-                        <div class="track-node done">
-                            <div class="track-dot"></div>
-                            <div class="track-content">
-                                <h5>تم إنشاء حجز الطلب بنجاح</h5>
-                                <p>منذ دقيقتين - معرّف المعاملة: #ALM-92401</p>
-                            </div>
-                        </div>
-                        <div class="track-node" id="track-step-proof">
-                            <div class="track-dot"></div>
-                            <div class="track-content">
-                                <h5>في انتظار رفع مستند إثبات التحويل</h5>
-                                <p>يرجى إرفاق الصورة لمراجعتها من الإدارة المالية للمنصة</p>
-                            </div>
-                        </div>
-                        <div class="track-node">
-                            <div class="track-dot"></div>
-                            <div class="track-content">
-                                <h5>التدقيق والتسليم اللوجستي للناقل</h5>
-                                <p>سيتم تفعيل كود الـ QR الخاص بالسائق بمجرد الموافقة المالية</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <button class="btn-primary" style="margin-top: auto; margin-bottom: 4px;" id="btn-submit-payment" onclick="submitPaymentProof()" disabled style="opacity: 0.6;">تأكيد إرسال المستند للمراجعة</button>
-                </div>
-
-
-                <div class="app-screen" id="screen-group">
-                    <div class="app-bar">
-                        <div class="app-bar-action"><i class="fa-solid fa-users"></i></div>
-                        <div class="app-bar-title">مجموعات الشراء المشترك</div>
-                        <div class="app-bar-action"><i class="fa-solid fa-circle-question"></i></div>
-                    </div>
-
-                    <div style="background: var(--gradient); border-radius: var(--radius-md); padding: 16px; color:#ffffff; margin-bottom: 20px;">
-                        <h3 style="font-size: 15px; font-weight:800; margin-bottom: 4px;">ميزة الاكتتاب والمشاركة التضامنية</h3>
-                        <p style="font-size: 11px; opacity: 0.9; line-height: 1.5;">اشترك مع مستخدمين آخرين لشراء عجل أو إبل كاملة وتوزيع الحصص والوزن بالتساوي بأسعار جملة مخفضة وحصرية.</p>
-                    </div>
-
-                    <div class="section-header">
-                        <h4>مجموعات نشطة قاربت على الاكتمال</h4>
-                    </div>
-
-                    <div class="group-card">
-                        <div style="display:flex; justify-content:space-between; align-items:center;">
-                            <span class="timer-badge"><i class="fa-regular fa-clock"></i> متبقي 14 ساعة</span>
-                            <span style="font-size: 11px; color: var(--app-text-secondary); font-weight:600;">مجموعة #B-902</span>
-                        </div>
-                        <h4 style="font-size: 14px; font-weight:800; margin-top: 10px;">عجل بقري هجين (وزن صافي 380 كجم)</h4>
-                        <p style="font-size: 11px; color: var(--app-text-secondary); margin-top: 2px;">الموقع المستهدف للتوزيع: لكصر، نواكشوط</p>
-                        
-                        <div class="progress-container">
-                            <div class="progress-bar-bg">
-                                <div class="progress-bar-fill" style="width: 75%;"></div>
-                            </div>
-                            <div class="progress-labels">
-                                <span>اكتمل بنسبة 75%</span>
-                                <span>6 / 8 مساهمين</span>
-                            </div>
-                        </div>
-
-                        <div style="display:flex; justify-content:space-between; align-items:center; margin-top: 12px; border-top: 1px dashed var(--border-color); padding-top:10px;">
-                            <div>
-                                <span style="font-size: 10px; color:var(--app-text-secondary); display:block;">سعر السهم التشاركي</span>
-                                <strong style="font-size: 15px; color: var(--primary); font-weight:800;">4,500 MRU</strong>
-                            </div>
-                            <button class="btn-secondary" style="width: auto; padding: 6px 14px; font-size:12px;" onclick="joinGroupBuy('عجل بقري هجين (وزن صافي 380 كجم)', '4,500 MRU', 'أبقار منتجة')">انضم الآن</button>
-                        </div>
-                    </div>
-
-                    <div class="group-card">
-                        <div style="display:flex; justify-content:space-between; align-items:center;">
-                            <span class="timer-badge"><i class="fa-regular fa-clock"></i> متبقي يومين</span>
-                            <span style="font-size: 11px; color: var(--app-text-secondary); font-weight:600;">مجموعة #B-712</span>
-                        </div>
-                        <h4 style="font-size: 14px; font-weight:800; margin-top: 10px;">ناقة جمل وادان الكبيرة الحجم</h4>
-                        <p style="font-size: 11px; color: var(--app-text-secondary); margin-top: 2px;">الموقع المستهدف للتوزيع: توجنين، نواكشوط الشمالية</p>
-                        
-                        <div class="progress-container">
-                            <div class="progress-bar-bg">
-                                <div class="progress-bar-fill" style="width: 40%;"></div>
-                            </div>
-                            <div class="progress-labels">
-                                <span>اكتمل بنسبة 40%</span>
-                                <span>4 / 10 مساهمين</span>
-                            </div>
-                        </div>
-
-                        <div style="display:flex; justify-content:space-between; align-items:center; margin-top: 12px; border-top: 1px dashed var(--border-color); padding-top:10px;">
-                            <div>
-                                <span style="font-size: 10px; color:var(--app-text-secondary); display:block;">سعر السهم التشاركي</span>
-                                <strong style="font-size: 15px; color: var(--primary); font-weight:800;">5,200 MRU</strong>
-                            </div>
-                            <button class="btn-secondary" style="width: auto; padding: 6px 14px; font-size:12px;" onclick="joinGroupBuy('ناقة جمل وادان الكبيرة الحجم', '5,200 MRU', 'إبل مجاهيم')">انضم الآن</button>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="app-screen" id="screen-profile">
-                    <div class="app-bar">
-                        <div class="app-bar-action"><i class="fa-solid fa-gear"></i></div>
-                        <div class="app-bar-title">حسابي الشخصي</div>
-                        <div class="app-bar-action" onclick="logoutSimulate()"><i class="fa-solid fa-arrow-right-from-bracket"></i></div>
-                    </div>
-
-                    <div class="profile-header-card">
-                        <div class="profile-pic">
-                            <i class="fa-regular fa-user"></i>
-                        </div>
-                        <h3 style="font-size: 16px; font-weight:800;">سيدي محمد ولد البشير</h3>
-                        <p style="font-size: 11px; opacity: 0.85; margin-top: 2px;">حساب مشترٍ - نواكشوط، موريتانيا</p>
-                    </div>
-
-                    <div class="profile-stats-row">
-                        <div class="stat-box">
-                            <h4>04</h4>
-                            <p>طلبات منجزة</p>
-                        </div>
-                        <div class="stat-box">
-                            <h4>01</h4>
-                            <p>قيد الانتظار</p>
-                        </div>
-                        <div class="stat-box">
-                            <h4>12</h4>
-                            <p>المفضلة</p>
-                        </div>
-                    </div>
-
-                    <div class="menu-list">
-                        <div class="menu-item" onclick="navigateTo('screen-home')">
-                            <i class="fa-solid fa-box-open"></i>
-                            <span>سجل المشتريات والطلبات السابقة</span>
-                            <i class="fa-solid fa-chevron-left"></i>
-                        </div>
-                        <div class="menu-item">
-                            <i class="fa-solid fa-wallet"></i>
-                            <span>المحفظة الإلكترونية والرصيد</span>
-                            <i class="fa-solid fa-chevron-left"></i>
-                        </div>
-                        <div class="menu-item" onclick="navigateTo('screen-search')">
-                            <i class="fa-solid fa-location-crosshairs"></i>
-                            <span>عناوين التوصيل الجغرافي المخزنة</span>
-                            <i class="fa-solid fa-chevron-left"></i>
-                        </div>
-                        <div class="menu-item">
-                            <i class="fa-solid fa-headset"></i>
-                            <span>الدعم الفني والاتصال بمدير التطبيق</span>
-                            <i class="fa-solid fa-chevron-left"></i>
-                        </div>
-                        <div class="menu-item">
-                            <i class="fa-solid fa-user-shield"></i>
-                            <span>توثيق الهوية الوطنية والتحقق</span>
-                            <i class="fa-solid fa-chevron-left"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <nav class="bottom-nav">
-                    <div class="nav-item active" id="nav-home" onclick="navigateTo('screen-home')">
-                        <i class="fa-solid fa-house"></i>
-                        <span>الرئيسية</span>
-                    </div>
-                    <div class="nav-item" id="nav-search" onclick="navigateTo('screen-search')">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <span>البحث</span>
-                    </div>
-                    <div class="nav-item" id="nav-group" onclick="navigateTo('screen-group')">
-                        <i class="fa-solid fa-users"></i>
-                        <span>التشاركي</span>
-                    </div>
-                    <div class="nav-item" id="nav-profile" onclick="navigateTo('screen-profile')">
-                        <i class="fa-solid fa-user"></i>
-                        <span>حسابي</span>
-                    </div>
-                </nav>
-
+                <!-- 7 شاشات رئيسية (Home, Details, Search, Checkout, Payment, Group, Profile) -->
+                <div class="app-screen active" id="screen-home"><div class="app-bar"><div class="app-bar-action"><i class="fa-solid fa-bars"></i></div><div class="app-bar-title">المربط</div><div class="app-bar-action" onclick="navigateTo('screen-profile')"><i class="fa-solid fa-bell"></i></div></div><div class="welcome-section"><h3>أهلاً بك في نواكشوط 👋</h3><h2>ابحث عن الأضحية المناسبة</h2></div><div class="home-search-trigger" onclick="navigateTo('screen-search')" style="background:var(--app-surface);border-radius:var(--radius-md);padding:14px;display:flex;gap:12px;margin-bottom:20px;cursor:pointer;"><i class="fa-solid fa-magnifying-glass"></i><span>ابحث بنوع الماشية، السعر...</span></div><div class="listings-grid" id="homeGrid"></div></div>
+                <div class="app-screen" id="screen-details"><div class="app-bar"><div class="app-bar-action" onclick="navigateTo('screen-home')"><i class="fa-solid fa-arrow-right"></i></div><div class="app-bar-title">تفاصيل الأضحية</div><div></div></div><div class="detail-gallery skeleton" style="height:180px;background:#e2e8f0;border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;margin-bottom:16px;"><i id="detail-fallback-icon" class="fa-solid fa-sheep"></i></div><div class="detail-info-block"><div><h3 id="dyn-title">كباش تيدم</h3><div id="dyn-location"><i class="fa-solid fa-location-dot"></i> نواكشوط</div><div class="detail-price" id="dyn-price" style="color:var(--primary);font-weight:800;">3200 MRU</div></div><div class="divider"></div><div class="specs-grid"><div class="spec-item"><i class="fa-solid fa-weight-hanging"></i><span>الوزن: 45 كجم</span></div><div class="spec-item"><i class="fa-solid fa-tags"></i><span id="dyn-breed">السلالة: تيدم</span></div></div><p id="dyn-description" style="font-size:12px;margin-top:12px;">وصف تفصيلي...</p></div><div class="detail-info-block seller-profile-row" style="display:flex;gap:12px;"><div class="seller-avatar" style="width:40px;height:40px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;">أ</div><div><div class="seller-name">أحمد محمود</div><div class="seller-badge">بائع موثق</div></div></div><button class="btn-primary" onclick="proceedToCheckout()"><i class="fa-solid fa-basket-shopping"></i> شراء فوري</button></div>
+                <div class="app-screen" id="screen-search"><div class="app-bar"><div class="app-bar-action" onclick="navigateTo('screen-home')"><i class="fa-solid fa-arrow-right"></i></div><div class="app-bar-title">بحث متقدم</div><div></div></div><div class="search-box-input"><input placeholder="غنم كباش..." style="width:100%;padding:12px;border-radius:var(--radius-md);background:var(--app-surface);"></div><div class="filter-section"><div class="filter-label">نطاق السعر</div><div class="range-inputs" style="display:flex;gap:8px;"><div class="range-box" style="flex:1;background:var(--app-surface);padding:8px;">من: 1500</div><div class="range-box" style="flex:1;background:var(--app-surface);padding:8px;">إلى: 8000</div></div></div><button class="btn-primary" onclick="navigateTo('screen-home')">تطبيق الفلتر</button></div>
+                <div class="app-screen" id="screen-checkout"><div class="app-bar"><div class="app-bar-action" onclick="navigateTo('screen-details')"><i class="fa-solid fa-arrow-right"></i></div><div class="app-bar-title">مراجعة الدفع</div><div></div></div><div class="checkout-item-card" style="display:flex;gap:12px;background:var(--app-surface);padding:12px;border-radius:var(--radius-md);"><div class="checkout-thumb"><i id="checkout-fallback-icon" class="fa-solid fa-sheep"></i></div><div><h5 id="checkout-dyn-title">المنتج</h5><span id="checkout-dyn-price" style="color:var(--primary);font-weight:800;">0 MRU</span></div></div><div class="invoice-card" style="padding:16px;background:var(--app-surface);border-radius:var(--radius-md);"><div class="invoice-row" style="display:flex;justify-content:space-between;"><span>السعر</span><span id="invoice-base">0</span></div><div class="invoice-row total" style="font-weight:800;"><span>الإجمالي</span><span id="invoice-total">0</span></div></div><button class="btn-primary" onclick="navigateTo('screen-payment')">تأكيد الدفع</button></div>
+                <div class="app-screen" id="screen-payment"><div class="app-bar"><div class="app-bar-action" onclick="navigateTo('screen-checkout')"><i class="fa-solid fa-arrow-right"></i></div><div class="app-bar-title">إثبات التحويل</div><div></div></div><div class="bank-details-box" style="background:var(--accent);padding:12px;border-radius:var(--radius-md);"><p>حساب بنكي: 2394-8493-2943</p></div><div class="upload-dropzone" onclick="simulateFileUpload()"><i class="fa-solid fa-cloud-arrow-up" id="upload-icon"></i><h4 id="upload-status">ارفع صورة الإيصال</h4></div><div class="status-tracking-box"><div class="track-node done"><div class="track-dot"></div><div>تم الحجز</div></div><div class="track-node" id="track-step-proof"><div class="track-dot"></div><div>انتظار الإيصال</div></div></div><button class="btn-primary" id="btn-submit-payment" onclick="submitPaymentProof()" disabled style="opacity:0.6;">إرسال للمراجعة</button></div>
+                <div class="app-screen" id="screen-group"><div class="app-bar"><div class="app-bar-title">الشراء التشاركي</div></div><div class="group-card"><h4>عجل بقري هجين</h4><div class="progress-container"><div class="progress-bar-bg"><div class="progress-bar-fill" style="width:75%"></div></div><div>6/8 مساهمين</div></div><button class="btn-secondary" onclick="joinGroupBuy('عجل بقري هجين','4500 MRU','أبقار منتجة')">انضم (4500 MRU)</button></div><div class="group-card"><h4>ناقة وادان</h4><div class="progress-container"><div class="progress-bar-bg"><div class="progress-bar-fill" style="width:40%"></div></div><div>4/10 مساهمين</div></div><button class="btn-secondary" onclick="joinGroupBuy('ناقة وادان','5200 MRU','إبل مجاهيم')">انضم (5200 MRU)</button></div></div>
+                <div class="app-screen" id="screen-profile"><div class="app-bar"><div class="app-bar-action"><i class="fa-solid fa-gear"></i></div><div class="app-bar-title">حسابي</div><div></div></div><div class="profile-header-card"><div class="profile-pic"><i class="fa-regular fa-user"></i></div><h3>سيدي محمد</h3></div><div class="menu-list"><div class="menu-item"><i class="fa-solid fa-box"></i><span>طلباتي</span></div><div class="menu-item" onclick="logoutSimulate()"><i class="fa-solid fa-sign-out"></i><span>تسجيل خروج</span></div></div></div>
+                <nav class="bottom-nav"><div class="nav-item active" onclick="navigateTo('screen-home')"><i class="fa-solid fa-house"></i><span>الرئيسية</span></div><div class="nav-item" onclick="navigateTo('screen-search')"><i class="fa-solid fa-magnifying-glass"></i><span>بحث</span></div><div class="nav-item" onclick="navigateTo('screen-group')"><i class="fa-solid fa-users"></i><span>تشاركي</span></div><div class="nav-item" onclick="navigateTo('screen-profile')"><i class="fa-solid fa-user"></i><span>حسابي</span></div></nav>
                 <div class="phone-home-indicator"></div>
             </div>
         </div>
-
     </main>
-
     <script>
-        // Temporary Runtime Context Variables
-        let currentSelectedAnimal = {
-            title: 'كباش تيدم الفاخرة',
-            price: '3,200 MRU',
-            description: 'نعجة ممتازة للتربية والإنتاج من سلالات محلية نقية ومحصنة بالكامل بمقاطعة تفرغ زينة.',
-            breed: 'غنم تيدم',
-            icon: 'fa-sheep'
-        };
-
-        // 1. NAVIGATION ROUTING SIMULATOR
-        function navigateTo(screenId) {
-            // Fade out active screens
-            const screens = document.querySelectorAll('.app-screen');
-            screens.forEach(screen => {
-                screen.classList.remove('active');
-            });
-
-            // Activate target screen
-            const targetScreen = document.getElementById(screenId);
-            if(targetScreen) {
-                targetScreen.classList.add('active');
-                // Scroll screen container to top on navigation action
-                targetScreen.scrollTop = 0;
-            }
-
-            // Sync navigation bottom tab highlighters
-            updateBottomNavSelection(screenId);
-        }
-
-        function updateBottomNavSelection(screenId) {
-            const navItems = document.querySelectorAll('.nav-item');
-            navItems.forEach(item => item.classList.remove('active'));
-
-            if (screenId === 'screen-home' || screenId === 'screen-details') {
-                document.getElementById('nav-home').classList.add('active');
-            } else if (screenId === 'screen-search') {
-                document.getElementById('nav-search').classList.add('active');
-            } else if (screenId === 'screen-group') {
-                document.getElementById('nav-group').classList.add('active');
-            } else if (screenId === 'screen-profile' || screenId === 'screen-checkout' || screenId === 'screen-payment') {
-                document.getElementById('nav-profile').classList.add('active');
-            }
-        }
-
-        // 2. THEME INJECTION MECHANISM
-        function switchTheme(themeId, clickedBtn) {
-            // Manage Active Class State on Buttons
-            const buttons = document.querySelectorAll('.theme-btn');
-            buttons.forEach(btn => btn.classList.remove('active'));
-            clickedBtn.classList.add('active');
-
-            // Apply body toggle marker for dark mode specifics if theme 4 is chosen
-            if(themeId === 4) {
-                document.body.classList.add('dark-active');
-            } else {
-                document.body.classList.remove('dark-active');
-            }
-
-            // Map and Assign CSS custom dynamic tokens mapping values instantly
+        // بيانات المنتجات (14 عنصرًا لعرض غني)
+        const products = [
+            { title: "كباش تيدم الفاخر", price: "3200 MRU", desc: "نعجة ممتازة للتربية", breed: "غنم تيدم", location: "تفرغ زينة", icon: "fa-sheep" },
+            { title: "إبل المذرذرة", price: "24500 MRU", desc: "حاشي صغير للولائم", breed: "إبل مجاهيم", location: "المذرذرة", icon: "fa-camel" },
+            { title: "بقر هولشتاين", price: "18000 MRU", desc: "بقرة حلوب هجينة", breed: "أبقار منتجة", location: "عرفات", icon: "fa-cow" },
+            { title: "ماعز مرابطي", price: "2100 MRU", desc: "تيس بلدي ممتاز", breed: "ماعز بلدي", location: "دار النعيم", icon: "fa-cheese" },
+            { title: "خروف الحوض", price: "4100 MRU", desc: "خروف أسود فاخر", breed: "غنم الحوض", location: "الحوض الشرقي", icon: "fa-sheep" },
+            { title: "جملي وادان", price: "31900 MRU", desc: "جمل كبير للتضحية", breed: "إبل أصيلة", location: "وادان", icon: "fa-camel" },
+            { title: "عجل تازيازت", price: "15600 MRU", desc: "لحم ممتاز", breed: "بقر محلي", location: "تازيازت", icon: "fa-cow" },
+            { title: "تيس انواذيبو", price: "2800 MRU", desc: "ماعز بحري", breed: "ماعز ساحلي", location: "انواذيبو", icon: "fa-cheese" }
+        ];
+        let currentSelectedAnimal = products[0];
+        
+        function renderHomeGrid() { let grid = document.getElementById('homeGrid'); if(!grid) return; grid.innerHTML = products.map(p => `<div class="animal-card" onclick='openAnimalDetails(${JSON.stringify(p)})'><div class="card-image-box skeleton"><i class="fa-solid ${p.icon}"></i></div><div class="card-details"><div class="card-title">${p.title}</div><div class="card-price-row"><span class="card-price" style="color:var(--primary);">${p.price}</span></div></div></div>`).join(''); }
+        function openAnimalDetails(p) { currentSelectedAnimal = p; document.getElementById('dyn-title').innerText = p.title; document.getElementById('dyn-price').innerText = p.price; document.getElementById('dyn-description').innerText = p.desc; document.getElementById('dyn-breed').innerText = "السلالة: "+p.breed; document.getElementById('dyn-location').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${p.location}`; let iconEl = document.getElementById('detail-fallback-icon'); if(iconEl) iconEl.className = `fa-solid ${p.icon}`; navigateTo('screen-details'); }
+        function proceedToCheckout() { document.getElementById('checkout-dyn-title').innerText = currentSelectedAnimal.title; document.getElementById('checkout-dyn-price').innerText = currentSelectedAnimal.price; document.getElementById('invoice-base').innerText = currentSelectedAnimal.price; let num = parseInt(currentSelectedAnimal.price.replace(/,/g,'')) || 3200; document.getElementById('invoice-total').innerText = (num+350)+" MRU"; document.getElementById('checkout-fallback-icon').className = `fa-solid ${currentSelectedAnimal.icon}`; navigateTo('screen-checkout'); }
+        function joinGroupBuy(title, price, breed) { currentSelectedAnimal = { title, price, desc:"شراء تشاركي جماعي", breed, icon: (breed.includes('غنم')?'fa-sheep':breed.includes('إبل')?'fa-camel':breed.includes('بقر')?'fa-cow':'fa-cheese') }; proceedToCheckout(); }
+        function simulateFileUpload() { document.getElementById('upload-status').innerText = "تم الرفع ✅"; document.getElementById('upload-icon').className = "fa-solid fa-circle-check"; document.getElementById('track-step-proof').classList.add('done'); let btn = document.getElementById('btn-submit-payment'); btn.disabled = false; btn.style.opacity = 1; alert("تم رفع الصورة بنجاح. يمكنك إرسالها للمراجعة."); }
+        function submitPaymentProof() { alert("تم إرسال مستندات الدفع، شكراً لاستخدامكم المربط"); navigateTo('screen-home'); }
+        function logoutSimulate() { alert("تسجيل الخروج التجريبي"); navigateTo('screen-home'); }
+        function navigateTo(screenId) { document.querySelectorAll('.app-screen').forEach(s => s.classList.remove('active')); let target = document.getElementById(screenId); if(target) target.classList.add('active'); document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active')); if(screenId.includes('home')) document.querySelector('.nav-item:first-child')?.classList.add('active'); else if(screenId.includes('search')) document.querySelectorAll('.nav-item')[1]?.classList.add('active'); else if(screenId.includes('group')) document.querySelectorAll('.nav-item')[2]?.classList.add('active'); else document.querySelectorAll('.nav-item')[3]?.classList.add('active'); }
+        
+        // تبديل الثيمات عبر 14 رقمًا تفاعليًا يدعم المستخدم اختيار أي رقم من 1 إلى 14
+        function switchThemeById(themeId, btnElement) {
+            document.querySelectorAll('.theme-btn').forEach(btn=>btn.classList.remove('active'));
+            if(btnElement) btnElement.classList.add('active');
+            if(themeId === 4) document.body.classList.add('dark-active'); else document.body.classList.remove('dark-active');
             const root = document.documentElement;
             root.style.setProperty('--primary', `var(--theme-${themeId}-primary)`);
             root.style.setProperty('--primary-hover', `var(--theme-${themeId}-primary-hover)`);
@@ -1572,99 +365,14 @@
             root.style.setProperty('--app-text-secondary', `var(--theme-${themeId}-text-secondary)`);
             root.style.setProperty('--app-shadow', `var(--theme-${themeId}-shadow)`);
         }
-
-        // 3. DATA RENDERING PIPELINE FOR PRODUCT DETAILS
-        function openAnimalDetails(title, price, desc, breed, location) {
-            currentSelectedAnimal = { title, price, description: desc, breed, icon: getIconClass(breed) };
-
-            // Inject structural text contents into elements
-            document.getElementById('dyn-title').innerText = title;
-            document.getElementById('dyn-price').innerText = price;
-            document.getElementById('dyn-description').innerText = desc;
-            document.getElementById('dyn-breed').innerText = "السلالة: " + breed;
-            document.getElementById('dyn-location').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${location}`;
-            
-            // Set contextual icons dynamically
-            const galleryIcon = document.getElementById('detail-fallback-icon');
-            galleryIcon.className = `fa-solid ${currentSelectedAnimal.icon}`;
-
-            navigateTo('screen-details');
-        }
-
-        function getIconClass(breed) {
-            if(breed.includes('غنم') || breed.includes('كباش')) return 'fa-sheep';
-            if(breed.includes('إبل')) return 'fa-camel';
-            if(breed.includes('بقر')) return 'fa-cow';
-            if(breed.includes('ماعز')) return 'fa-cheese';
-            return 'fa-sheep';
-        }
-
-        // 4. CHECKOUT SYNCHRONIZATION DATA TRANSLATION
-        function proceedToCheckout() {
-            document.getElementById('checkout-dyn-title').innerText = currentSelectedAnimal.title;
-            document.getElementById('checkout-dyn-breed').innerText = "الفئة: " + currentSelectedAnimal.breed;
-            document.getElementById('checkout-dyn-price').innerText = currentSelectedAnimal.price;
-            document.getElementById('checkout-fallback-icon').className = `fa-solid ${currentSelectedAnimal.icon}`;
-
-            // Sync values inner invoices values text
-            document.getElementById('invoice-base').innerText = currentSelectedAnimal.price;
-            let numericPrice = parseInt(currentSelectedAnimal.price.replace(/,/g, ''));
-            if(isNaN(numericPrice)) numericPrice = 3200;
-            document.getElementById('invoice-total').innerText = (numericPrice + 350) + " MRU";
-
-            // Reset Payment Upload Faked Form State
-            document.getElementById('upload-status').innerText = "اضغط هنا لاختيار صورة الوصل المالي";
-            document.getElementById('upload-subtext').innerText = "صيغ الملفات المقبولة: JPG, PNG كحد أقصى 5 ميجا بايت";
-            document.getElementById('upload-icon').className = "fa-solid fa-cloud-arrow-up";
-            document.getElementById('track-step-proof').classList.remove('done');
-            document.getElementById('btn-submit-payment').disabled = true;
-            document.getElementById('btn-submit-payment').style.opacity = 0.6;
-
-            navigateTo('screen-checkout');
-        }
-
-        function joinGroupBuy(title, sharePrice, breed) {
-            currentSelectedAnimal = {
-                title: title,
-                price: sharePrice,
-                description: 'مساهمة مخصصة في شراء جماعي تشاركي للأضحية المذكورة لتخفيف الأعباء المالية والتوزيع المنصف.',
-                breed: breed,
-                icon: getIconClass(breed)
-            };
-            proceedToCheckout();
-        }
-
-        // 5. INTERACTION BEHAVIORS SIMULATIONS
-        function simulateFileUpload() {
-            const statusText = document.getElementById('upload-status');
-            const subtext = document.getElementById('upload-subtext');
-            const icon = document.getElementById('upload-icon');
-            const submitBtn = document.getElementById('btn-submit-payment');
-
-            statusText.innerText = "جاري رفع وقراءة ملف الصورة...⏳";
-            
-            setTimeout(() => {
-                statusText.innerText = "تم رفع إيصال التحويل بنجاح! ✅";
-                subtext.innerText = "لقطة_شاشة_المصرفي_2026.png (420 KB)";
-                icon.className = "fa-solid fa-circle-check";
-                icon.style.color = "var(--primary)";
-                
-                // Advance interactive timeline tracker
-                document.getElementById('track-step-proof').classList.add('done');
-                submitBtn.disabled = false;
-                submitBtn.style.opacity = 1;
-            }, 1200);
-        }
-
-        function submitPaymentProof() {
-            alert("تم إرسال مستندات المعاملة إلى إدارة منصة المربط بنجاح. سيقوم النظام بإشعار هاتفك بمجرد اكتمال المراجعة اللوجستية وتأكيد كود التوصيل.");
-            navigateTo('screen-home');
-        }
-
-        function logoutSimulate() {
-            alert("محاكاة تسجيل الخروج الآمن للمستخدم من نظام المربط والعودة لشاشة الدخول.");
-            navigateTo('screen-home');
-        }
+        
+        // بناء أزرار الثيمات ديناميكيًا للأرقام 1-14
+        const themeColors = ["#10b981","#b45309","#2563eb","#1e293b","#f97316","#7c3aed","#dc2626","#d946ef","#0ea5e9","#84cc16","#f43f5e","#14b8a6","#a855f7","#facc15"];
+        function buildThemeButtons() { const container = document.getElementById('dynamicThemeButtons'); if(!container) return; for(let i=1;i<=14;i++){ let btn = document.createElement('button'); btn.className = 'theme-btn'; if(i===1) btn.classList.add('active'); btn.style.backgroundColor = themeColors[i-1]; btn.setAttribute('data-tooltip', `${i}. ثيم مميز`); btn.onclick = (function(id){ return function(){ switchThemeById(id, this); } })(i); container.appendChild(btn); } }
+        buildThemeButtons();
+        renderHomeGrid();
+        // تفعيل أول ثيم
+        switchThemeById(1, document.querySelector('.theme-btn'));
     </script>
 </body>
 </html>
